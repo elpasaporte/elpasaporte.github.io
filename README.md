@@ -30,7 +30,7 @@ CI runs the same checks, and the link check with lychee checks the links between
 
 | Repository                                                        | What it is                            |
 | ----------------------------------------------------------------- | ------------------------------------- |
-| [passwords-droid](https://github.com/elpasaporte/passwords-droid) | Android client                        |
+| [pasaporte-android](https://github.com/elpasaporte/pasaporte-android) | Android client                        |
 | [puente](https://github.com/elpasaporte/puente)                   | Browser extension                     |
 | [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac)     | macOS app                             |
 | [pasaporte-linux](https://github.com/elpasaporte/pasaporte-linux) | Linux app                             |

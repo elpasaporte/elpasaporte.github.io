@@ -33,16 +33,16 @@
 
       <section class="panel glass" aria-labelledby="android">
         <h2 id="android">Android</h2>
-        <p>passwords-droid needs Android 14 or newer.</p>
+        <p>pasaporte-android needs Android 14 or newer.</p>
         <ol>
-          <li>Download the newest APK from the <a href="https://github.com/elpasaporte/passwords-droid/releases/latest">passwords-droid releases</a> and open it on the phone. Android asks once to allow installs from your browser or file manager.</li>
+          <li>Download the newest APK from the <a href="https://github.com/elpasaporte/pasaporte-android/releases/latest">pasaporte-android releases</a> and open it on the phone. Android asks once to allow installs from your browser or file manager.</li>
           <li>On the computer, export your secret key locked with a one-time code:
             <pre tabindex="0"><code>gpg --armor --gen-random 1 24
 gpg --armor --export-secret-keys &lt;key id&gt; | gpg --armor --symmetric --output key.sec.asc</code></pre>
           </li>
           <li>In the app, import <code>key.sec.asc</code> and enter the code. Then delete the file from both devices.</li>
           <li>Enter the store's git URL, let the app make an SSH key, and add that key to the repository as a deploy key with write access. Clone.</li>
-          <li>In <strong>Settings, Passwords, passkeys and autofill</strong>, choose passwords-droid. For Chrome, also turn on <strong>Autofill using another service</strong> in Chrome's autofill settings.</li>
+          <li>In <strong>Settings, Passwords, passkeys and autofill</strong>, choose Pasaporte. For Chrome, also turn on <strong>Autofill using another service</strong> in Chrome's autofill settings.</li>
         </ol>
       </section>
 
