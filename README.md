@@ -1,6 +1,6 @@
 # elpasaporte.github.io
 
-![El Pasaporte logo: a passport with a key on its cover](https://raw.githubusercontent.com/elpasaporte/.github/main/brand/logo.svg)
+![El Pasaporte logo: a passport with a key on its cover, on a night-blue tile](https://raw.githubusercontent.com/elpasaporte/.github/main/brand/app-icon.svg)
 
 _El pasaporte_ is Spanish for "the passport": one [gopass](https://www.gopass.pw/) password store, on every device. This repository is the organisation's landing page, served by GitHub Pages at <https://elpasaporte.github.io/>.
 
