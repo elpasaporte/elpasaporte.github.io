@@ -28,18 +28,18 @@ CI runs the same checks, and the link check with lychee checks the links between
 
 ## The family
 
-| Repository                                                        | What it is                            |
-| ----------------------------------------------------------------- | ------------------------------------- |
+| Repository                                                            | What it is                            |
+| --------------------------------------------------------------------- | ------------------------------------- |
 | [pasaporte-android](https://github.com/elpasaporte/pasaporte-android) | Android client                        |
-| [puente](https://github.com/elpasaporte/puente)                   | Browser extension                     |
-| [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac)     | macOS app                             |
-| [pasaporte-linux](https://github.com/elpasaporte/pasaporte-linux) | Linux app                             |
-| [reloj](https://github.com/elpasaporte/reloj)                     | One-time codes on a Wear OS watch     |
-| [revisor](https://github.com/elpasaporte/revisor)                 | Checks a store for problems           |
-| [respaldo](https://github.com/elpasaporte/respaldo)               | Backs up a store                      |
-| [compartir](https://github.com/elpasaporte/compartir)             | Page for one-off share links          |
-| [formato](https://github.com/elpasaporte/formato)                 | The store format and its test vectors |
-| [homebrew-tap](https://github.com/elpasaporte/homebrew-tap)       | Homebrew formulae                     |
+| [puente](https://github.com/elpasaporte/puente)                       | Browser extension                     |
+| [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac)         | macOS app                             |
+| [pasaporte-linux](https://github.com/elpasaporte/pasaporte-linux)     | Linux app                             |
+| [reloj](https://github.com/elpasaporte/reloj)                         | One-time codes on a Wear OS watch     |
+| [revisor](https://github.com/elpasaporte/revisor)                     | Checks a store for problems           |
+| [respaldo](https://github.com/elpasaporte/respaldo)                   | Backs up a store                      |
+| [compartir](https://github.com/elpasaporte/compartir)                 | Page for one-off share links          |
+| [formato](https://github.com/elpasaporte/formato)                     | The store format and its test vectors |
+| [homebrew-tap](https://github.com/elpasaporte/homebrew-tap)           | Homebrew formulae                     |
 
 ## License
 
