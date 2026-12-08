@@ -32,6 +32,7 @@ CI runs the same checks, and the link check with lychee checks the links between
 | --------------------------------------------------------------------- | ------------------------------------- |
 | [pasaporte-android](https://github.com/elpasaporte/pasaporte-android) | Android client                        |
 | [puente](https://github.com/elpasaporte/puente)                       | Browser extension                     |
+| [pilar](https://github.com/elpasaporte/pilar)                         | The extension's native host           |
 | [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac)         | macOS app                             |
 | [pasaporte-linux](https://github.com/elpasaporte/pasaporte-linux)     | Linux app                             |
 | [reloj](https://github.com/elpasaporte/reloj)                         | One-time codes on a Wear OS watch     |
