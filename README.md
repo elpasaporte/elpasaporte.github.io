@@ -41,6 +41,7 @@ CI runs the same checks, and the link check with lychee checks the links between
 | [compartir](https://github.com/elpasaporte/compartir)                 | Page for one-off share links          |
 | [formato](https://github.com/elpasaporte/formato)                     | The store format and its test vectors |
 | [homebrew-tap](https://github.com/elpasaporte/homebrew-tap)           | Homebrew formulae                     |
+| [habilidad](https://github.com/elpasaporte/habilidad)                 | A Claude Code skill for gopass        |
 
 ## License
 
