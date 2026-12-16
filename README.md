@@ -7,7 +7,7 @@ _El pasaporte_ is Spanish for "the passport": one [gopass](https://www.gopass.pw
 ## Pages
 
 - `index.html`: what elpasaporte is, with a card for each client and tool and a link to its repository.
-- `install.html`: how to install the clients on Android, in the browser, on macOS and on Linux.
+- `install.html`: how to install the clients on Android, in the browser (from the browsers' stores), on macOS and on Linux.
 - `privacy.html`: the privacy policy of every elpasaporte app and extension, and of this site. The Chrome Web Store and Firefox Add-ons link to it.
 
 ## How it is built
@@ -33,11 +33,16 @@ CI runs the same checks, and the link check with lychee checks the links between
 | [pasaporte-android](https://github.com/elpasaporte/pasaporte-android) | Android client                        |
 | [puente](https://github.com/elpasaporte/puente)                       | Browser extension                     |
 | [pilar](https://github.com/elpasaporte/pilar)                         | The extension's native host           |
-| [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac)         | macOS app                             |
+| [pasaporte-mac](https://github.com/elpasaporte/pasaporte-mac)         | macOS AutoFill                        |
 | [pasaporte-linux](https://github.com/elpasaporte/pasaporte-linux)     | Linux app                             |
+| [pasaporte-ios](https://github.com/elpasaporte/pasaporte-ios)         | iPhone AutoFill                       |
 | [reloj](https://github.com/elpasaporte/reloj)                         | One-time codes on a Wear OS watch     |
+| [tienda](https://github.com/elpasaporte/tienda)                       | F-Droid repository                    |
 | [revisor](https://github.com/elpasaporte/revisor)                     | Checks a store for problems           |
-| [respaldo](https://github.com/elpasaporte/respaldo)                   | Backs up a store                      |
+| [respaldo](https://github.com/elpasaporte/respaldo)                   | Recovery kit for the GPG key          |
+| [herencia](https://github.com/elpasaporte/herencia)                   | Emergency access with Shamir shares   |
+| [vigia](https://github.com/elpasaporte/vigia)                         | GitHub Action that guards a store     |
+| [mudanza](https://github.com/elpasaporte/mudanza)                     | Import from other password managers   |
 | [compartir](https://github.com/elpasaporte/compartir)                 | Page for one-off share links          |
 | [formato](https://github.com/elpasaporte/formato)                     | The store format and its test vectors |
 | [homebrew-tap](https://github.com/elpasaporte/homebrew-tap)           | Homebrew formulae                     |

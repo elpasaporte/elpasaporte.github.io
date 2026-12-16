@@ -64,17 +64,27 @@
           <li class="card glass">
             <span class="kind">macOS</span>
             <h3><a class="repo" href="https://github.com/elpasaporte/pasaporte-mac">pasaporte-mac</a></h3>
-            <p>A native macOS app for searching, reading and editing the store.</p>
+            <p>Passwords and passkeys from the store in Safari and every Mac app, through macOS AutoFill.</p>
           </li>
           <li class="card glass">
             <span class="kind">Linux</span>
             <h3><a class="repo" href="https://github.com/elpasaporte/pasaporte-linux">pasaporte-linux</a></h3>
-            <p>A native Linux desktop app for searching, reading and editing the store.</p>
+            <p>A Linux desktop app (GTK 4) that searches the store, copies passwords and one-time codes, and shows passkeys.</p>
+          </li>
+          <li class="card glass">
+            <span class="kind">iPhone</span>
+            <h3><a class="repo" href="https://github.com/elpasaporte/pasaporte-ios">pasaporte-ios</a></h3>
+            <p>Passwords and passkeys from the store in Safari and every iPhone app, through iOS AutoFill.</p>
           </li>
           <li class="card glass">
             <span class="kind">Wear OS</span>
             <h3><a class="repo" href="https://github.com/elpasaporte/reloj">reloj</a></h3>
             <p>"The watch": one-time codes from the store on a Wear OS watch.</p>
+          </li>
+          <li class="card glass">
+            <span class="kind">F-Droid</span>
+            <h3><a class="repo" href="https://github.com/elpasaporte/tienda">tienda</a></h3>
+            <p>"The shop": the F-Droid repository, so pasaporte-android and reloj update themselves.</p>
           </li>
         </ul>
       </section>
@@ -85,12 +95,27 @@
           <li class="card glass">
             <span class="kind">Audit</span>
             <h3><a class="repo" href="https://github.com/elpasaporte/revisor">revisor</a></h3>
-            <p>"The inspector": checks a store for problems: weak, reused or old passwords and recipient mistakes.</p>
+            <p>"The inspector": an audit of the whole store: weak, reused, leaked and old passwords, and entries without TOTP.</p>
           </li>
           <li class="card glass">
             <span class="kind">Backup</span>
             <h3><a class="repo" href="https://github.com/elpasaporte/respaldo">respaldo</a></h3>
-            <p>"The backup": backs up a store, still encrypted, to somewhere other than its git host.</p>
+            <p>"The backup": a printed recovery kit for the store's GPG key, with paperkey text, QR codes and a restore procedure.</p>
+          </li>
+          <li class="card glass">
+            <span class="kind">Emergency access</span>
+            <h3><a class="repo" href="https://github.com/elpasaporte/herencia">herencia</a></h3>
+            <p>"The inheritance": splits the recovery kit into K-of-N Shamir shares for the people you trust.</p>
+          </li>
+          <li class="card glass">
+            <span class="kind">Guard</span>
+            <h3><a class="repo" href="https://github.com/elpasaporte/vigia">vigia</a></h3>
+            <p>"The lookout": a GitHub Action that checks the store's repository on each push: recipients, and no plain text.</p>
+          </li>
+          <li class="card glass">
+            <span class="kind">Import</span>
+            <h3><a class="repo" href="https://github.com/elpasaporte/mudanza">mudanza</a></h3>
+            <p>"The move": imports from Bitwarden, 1Password, Apple, Google and FIDO CXF, passkeys included.</p>
           </li>
           <li class="card glass">
             <span class="kind">Sharing</span>

@@ -35,7 +35,7 @@
         <h2 id="android">Android</h2>
         <p>pasaporte-android needs Android 14 or newer.</p>
         <ol>
-          <li>Download the newest APK from the <a href="https://github.com/elpasaporte/pasaporte-android/releases/latest">pasaporte-android releases</a> and open it on the phone. Android asks once to allow installs from your browser or file manager.</li>
+          <li>Add the <a href="https://elpasaporte.github.io/tienda/repo/">El Pasaporte F-Droid repository</a> to F-Droid and install Pasaporte, so it updates itself. Or download the newest APK from the <a href="https://github.com/elpasaporte/pasaporte-android/releases/latest">pasaporte-android releases</a> and open it on the phone. Android asks once to allow installs from your browser or file manager.</li>
           <li>On the computer, export your secret key locked with a one-time code:
             <pre tabindex="0"><code>gpg --armor --gen-random 1 24
 gpg --armor --export-secret-keys &lt;key id&gt; | gpg --armor --symmetric --output key.sec.asc</code></pre>
@@ -53,7 +53,10 @@ gpg --armor --export-secret-keys &lt;key id&gt; | gpg --armor --symmetric --outp
           <li>Install the native host with <a href="https://brew.sh/">Homebrew</a> on macOS or Linux:
             <pre tabindex="0"><code>brew install elpasaporte/tap/puente-host</code></pre>
           </li>
-          <li>Install the extension from the <a href="https://github.com/elpasaporte/puente/releases/latest">puente releases</a>, and follow the steps there for your browser.</li>
+          <li>Register the host with your browsers:
+            <pre tabindex="0"><code>puente-setup install</code></pre>
+          </li>
+          <li>Install puente from your browser's store: <a href="https://addons.mozilla.org/firefox/addon/puente-gopass/">Firefox</a>, <a href="https://chromewebstore.google.com/detail/puente/dcfljialplggfhjgbpjgkmdidipijddc">Chrome Web Store</a> or <a href="https://microsoftedge.microsoft.com/addons/detail/puente/odokaiomapelokcpchbfmhhjmkgddlej">Microsoft Edge</a>.</li>
           <li>Open a login page and press the toolbar button. To use passkeys, turn on <strong>Use passkeys from gopass</strong> in the extension's settings; every sign-in asks you to confirm in your <code>pinentry</code>.</li>
         </ol>
       </section>
@@ -62,7 +65,7 @@ gpg --armor --export-secret-keys &lt;key id&gt; | gpg --armor --symmetric --outp
         <h2 id="mac">macOS</h2>
         <ol>
           <li>Install <a href="https://www.gopass.pw/">gopass</a> and GnuPG, and clone your store with <code>gopass clone</code>.</li>
-          <li>Install pasaporte-mac as its <a href="https://github.com/elpasaporte/pasaporte-mac">README</a> describes, from its releases or from the <a href="https://github.com/elpasaporte/homebrew-tap">Homebrew tap</a>.</li>
+          <li>Build pasaporte-mac from source as its <a href="https://github.com/elpasaporte/pasaporte-mac">README</a> describes. It has no release yet.</li>
         </ol>
       </section>
 
@@ -70,7 +73,7 @@ gpg --armor --export-secret-keys &lt;key id&gt; | gpg --armor --symmetric --outp
         <h2 id="linux">Linux</h2>
         <ol>
           <li>Install gopass and GnuPG from your distribution, and clone your store with <code>gopass clone</code>.</li>
-          <li>Install pasaporte-linux as its <a href="https://github.com/elpasaporte/pasaporte-linux">README</a> describes, from its releases or from the <a href="https://github.com/elpasaporte/homebrew-tap">Homebrew tap</a>.</li>
+          <li>Build pasaporte-linux from source as its <a href="https://github.com/elpasaporte/pasaporte-linux">README</a> describes. It has no release yet.</li>
         </ol>
       </section>
     </main>
