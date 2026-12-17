@@ -41,6 +41,7 @@ CI runs the same checks, and the link check with lychee checks the links between
 | [revisor](https://github.com/elpasaporte/revisor)                     | Checks a store for problems           |
 | [respaldo](https://github.com/elpasaporte/respaldo)                   | Recovery kit for the GPG key          |
 | [herencia](https://github.com/elpasaporte/herencia)                   | Emergency access with Shamir shares   |
+| [llavero](https://github.com/elpasaporte/llavero)                     | Secrets bound to one Mac's enclave    |
 | [vigia](https://github.com/elpasaporte/vigia)                         | GitHub Action that guards a store     |
 | [mudanza](https://github.com/elpasaporte/mudanza)                     | Import from other password managers   |
 | [compartir](https://github.com/elpasaporte/compartir)                 | Page for one-off share links          |
